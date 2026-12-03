@@ -1,6 +1,8 @@
 # Universal Legal Disclosures
 Rise to Thrive Platform Network
 
+> REVIEW DRAFT — December 2, 2026. Not approved for publication. Section 6 proposed revision only; remaining entity, privacy, refund and dispute terms require reconciliation and legal review.
+
 This Universal Legal Disclosure document governs the use of all Rise to Thrive Academy platforms, programs, websites, and affiliated services.
 
 ## Table of Contents
@@ -115,13 +117,25 @@ processors as evidence in the event of a dispute.
 
 # SECTION 6 — COACHING AND FAITH-BASED DISCLAIMER
 
-Programs offered through the Rise to Thrive platform network may
-include faith-based educational perspectives.
+## Christian foundation and the experience of trauma
 
-These services are intended for educational and personal development
-purposes and do not constitute professional counseling or therapy.
+Our educational programs integrate Christian faith, Scripture, prayer and spiritual encouragement. We believe in Jesus Christ as the source of hope, healing and transformation. Our teaching distinguishes experiencing trauma from the hope of finding freedom from its continuing effects through a journey of recovery.
 
-Participation in programs is voluntary.
+Christians can experience trauma, grief, fear, distress and persistent physical or psychological symptoms. Experiencing these difficulties does not establish a lack of faith, spiritual failure, divine punishment or separation from God. Our message of hope is not a promise that believers will be immune to trauma or that faith alone will eliminate its effects. Recovery varies between individuals and may require ongoing support.
+
+## Scope of services and professional care
+
+Our programs provide non-clinical education, faith-based encouragement and personal development. Spiritual interpretations and frameworks are offered as faith perspectives, not clinical diagnoses or established explanations of medical or psychological conditions. They do not replace licensed medical, psychiatric or psychological care, therapy, crisis intervention, or legal or financial advice.
+
+Seeking qualified professional care is compatible with Christian faith. Participants are encouraged to obtain and continue appropriate care and should not discontinue or change prescribed treatment or medication based on our content. Participation is voluntary; participants may pause or stop exercises that cause distress. In an emergency, contact local emergency services or a qualified crisis service.
+
+## Individual outcomes and discernment
+
+Personal testimony and spiritual teaching are not guarantees of comparable results. We do not guarantee healing, symptom relief, spiritual, relational or financial outcomes, or recovery within a specified period. Continuing symptoms are not evidence of insufficient prayer, faith or effort.
+
+## AI-assisted presentation
+
+Some educational or promotional materials may use AI-assisted narration, synthetic voice, digital avatars or edited visuals representing Diane Salman MBA. Such presentations are not necessarily live recordings. AI-assisted production does not turn educational content into clinical advice. Materially synthetic presentations should be identified appropriately at the point of viewing.
 
 ---
 
