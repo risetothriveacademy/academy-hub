@@ -306,79 +306,25 @@ export default function Home() {
               <p className="mt-3 text-slate-300 leading-relaxed text-lg">
                 Recognize the struggle. Explore what lies beneath it through faith-based teachings and practical workbooks.
               </p>
-              <div className="mt-6 grid grid-cols-2 gap-x-4 gap-y-3 text-lg font-semibold text-slate-400 flex-1">
-                <div className="flex items-start gap-1.5">
-                  <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span><span className="block text-white">“I Can't Forgive Myself”</span><span className="block text-sm text-[#DB910F]">Stuck in Shame & Guilt</span></span>
-                </div>
-                <div className="flex items-start gap-1.5">
-                  <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span><span className="block text-white">“What If It Happens Again?”</span><span className="block text-sm text-[#DB910F]">Breaking the Cycle of Fear</span></span>
-                </div>
-                <div className="flex items-start gap-1.5">
-                  <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span><span className="block text-white">“Why Does This Keep Happening to Me?”</span><span className="block text-sm text-[#DB910F]">The Hidden Pattern Holding You Back</span></span>
-                </div>
-                <div className="flex items-start gap-1.5">
-                  <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span><span className="block text-white">“Why Can't I Let Go?”</span><span className="block text-sm text-[#DB910F]">Why You Can't Move On</span></span>
-                </div>
-                <div className="flex items-start gap-1.5">
-                  <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span><span className="block text-white">“I Can't See a Way Forward”</span><span className="block text-sm text-[#DB910F]">Fighting Hopelessness</span></span>
-                </div>
-                <div className="flex items-start gap-1.5">
-                  <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span><span className="block text-white">“What Is My Purpose Now?”</span><span className="block text-sm text-[#DB910F]">Feeling Lost in Your Purpose</span></span>
-                </div>
-                <div className="flex items-start gap-1.5">
-                  <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span><span className="block text-white">“I'm Tired of Being Strong”</span><span className="block text-sm text-[#DB910F]">Exhausted but Still Broken</span></span>
-                </div>
-                <div className="flex items-start gap-1.5">
-                  <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span><span className="block text-white">“I Can't Get Past What They Did to Me”</span><span className="block text-sm text-[#DB910F]">Resentment Ruining Your Peace</span></span>
-                </div>
-                <div className="flex items-start gap-1.5">
-                  <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span><span className="block text-white">“I'm Angry With Myself”</span><span className="block text-sm text-[#DB910F]">When Anger Turns Inward</span></span>
-                </div>
-                <div className="flex items-start gap-1.5">
-                  <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span><span className="block text-white">“Everything Feels Like Too Much”</span><span className="block text-sm text-[#DB910F]">Overwhelmed by Trauma</span></span>
-                </div>
-                <div className="flex items-start gap-1.5">
-                  <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span><span className="block text-white">“My Past Still Controls My Present”</span><span className="block text-sm text-[#DB910F]">Stuck in Your Past</span></span>
-                </div>
-                <div className="flex items-start gap-1.5">
-                  <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span><span className="block text-white">“Why Do I Feel Guilty Saying No?”</span><span className="block text-sm text-[#DB910F]">Struggling to Set Boundaries</span></span>
-                </div>
-                <div className="flex items-start gap-1.5">
-                  <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span><span className="block text-white">“How Do I Start All Over Again?”</span><span className="block text-sm text-[#DB910F]">Financial Despair</span></span>
-                </div>
-                <div className="flex items-start gap-1.5">
-                  <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span><span className="block text-white">“How Can I Forgive After What Happened?”</span><span className="block text-sm text-[#DB910F]">When Forgiveness Feels Impossible</span></span>
-                </div>
-                <div className="flex items-start gap-1.5">
-                  <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span><span className="block text-white">“I Don't Know Who I Am Anymore”</span><span className="block text-sm text-[#DB910F]">Losing Your Identity & Self-Worth</span></span>
-                </div>
-                <div className="flex items-start gap-1.5">
-                  <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span><span className="block text-white">“How Do I Live Without Them?”</span><span className="block text-sm text-[#DB910F]">Carrying the Weight of Grief</span></span>
-                </div>
-                <div className="flex items-start gap-1.5">
-                  <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span><span className="block text-white">“Even the Simplest Things Feel Difficult”</span><span className="block text-sm text-[#DB910F]">Trapped in Depression</span></span>
-                </div>
-                <div className="flex items-start gap-1.5">
-                  <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span><span className="block text-white">“My Mind Never Seems to Rest”</span><span className="block text-sm text-[#DB910F]">Why Anxiety Won't Let Go</span></span>
-                </div>
+              <div className="mt-6 grid grid-cols-2 auto-rows-fr gap-3 flex-1">
+                <Link href="/minicourses" className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-slate-800/70 px-3 py-4 text-center text-sm sm:text-base font-semibold text-[#DB910F] hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">“I Can't Forgive Myself”</Link>
+                <Link href="/minicourses" className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-slate-800/70 px-3 py-4 text-center text-sm sm:text-base font-semibold text-[#DB910F] hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">“What If It Happens Again?”</Link>
+                <Link href="/minicourses" className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-slate-800/70 px-3 py-4 text-center text-sm sm:text-base font-semibold text-[#DB910F] hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">“Why Does This Keep Happening to Me?”</Link>
+                <Link href="/minicourses" className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-slate-800/70 px-3 py-4 text-center text-sm sm:text-base font-semibold text-[#DB910F] hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">“Why Can't I Let Go?”</Link>
+                <Link href="/minicourses" className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-slate-800/70 px-3 py-4 text-center text-sm sm:text-base font-semibold text-[#DB910F] hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">“I Can't See a Way Forward”</Link>
+                <Link href="/minicourses" className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-slate-800/70 px-3 py-4 text-center text-sm sm:text-base font-semibold text-[#DB910F] hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">“What Is My Purpose Now?”</Link>
+                <Link href="/minicourses" className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-slate-800/70 px-3 py-4 text-center text-sm sm:text-base font-semibold text-[#DB910F] hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">“I'm Tired of Being Strong”</Link>
+                <Link href="/minicourses" className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-slate-800/70 px-3 py-4 text-center text-sm sm:text-base font-semibold text-[#DB910F] hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">“I Can't Get Past What They Did to Me”</Link>
+                <Link href="/minicourses" className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-slate-800/70 px-3 py-4 text-center text-sm sm:text-base font-semibold text-[#DB910F] hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">“I'm Angry With Myself”</Link>
+                <Link href="/minicourses" className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-slate-800/70 px-3 py-4 text-center text-sm sm:text-base font-semibold text-[#DB910F] hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">“Everything Feels Like Too Much”</Link>
+                <Link href="/minicourses" className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-slate-800/70 px-3 py-4 text-center text-sm sm:text-base font-semibold text-[#DB910F] hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">“My Past Still Controls My Present”</Link>
+                <Link href="/minicourses" className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-slate-800/70 px-3 py-4 text-center text-sm sm:text-base font-semibold text-[#DB910F] hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">“Why Do I Feel Guilty Saying No?”</Link>
+                <Link href="/minicourses" className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-slate-800/70 px-3 py-4 text-center text-sm sm:text-base font-semibold text-[#DB910F] hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">“How Do I Start All Over Again?”</Link>
+                <Link href="/minicourses" className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-slate-800/70 px-3 py-4 text-center text-sm sm:text-base font-semibold text-[#DB910F] hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">“How Can I Forgive After What Happened?”</Link>
+                <Link href="/minicourses" className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-slate-800/70 px-3 py-4 text-center text-sm sm:text-base font-semibold text-[#DB910F] hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">“I Don't Know Who I Am Anymore”</Link>
+                <Link href="/minicourses" className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-slate-800/70 px-3 py-4 text-center text-sm sm:text-base font-semibold text-[#DB910F] hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">“How Do I Live Without Them?”</Link>
+                <Link href="/minicourses" className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-slate-800/70 px-3 py-4 text-center text-sm sm:text-base font-semibold text-[#DB910F] hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">“Even the Simplest Things Feel Difficult”</Link>
+                <Link href="/minicourses" className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-slate-800/70 px-3 py-4 text-center text-sm sm:text-base font-semibold text-[#DB910F] hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">“My Mind Never Seems to Rest”</Link>
               </div>
 
               {/* Bottom section - aligned */}
