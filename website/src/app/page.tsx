@@ -280,7 +280,7 @@ export default function Home() {
 
           {/* Root-Cause Recovery */}
           <div className="flex flex-col space-y-6">
-            {/* Enroll now - Root-Cause Recovery Button */}
+            {/* Explore Root-Cause Recovery Button */}
             <Link
               href="/minicourses"
               className="block"
@@ -291,7 +291,7 @@ export default function Home() {
                     backgroundImage: `linear-gradient(90deg, ${BRAND.teal}, ${BRAND.gold}, ${BRAND.teal})`,
                   }}
                 >
-                  Enroll now - Root-Cause Recovery
+                  Explore Root-Cause Recovery
                 </div>
               </div>
             </Link>
@@ -301,83 +301,83 @@ export default function Home() {
                 18
               </div>
               <h3 className="text-2xl font-bold text-white group-hover:text-[#DB910F] transition-colors">
-                Discover the Root Cause that Prevents Your Healing
+                What Is Your Inner Voice Telling You?
               </h3>
               <p className="mt-3 text-slate-300 leading-relaxed text-lg">
-                Breakthrough teachings with practical workbooks designed to address the root causes holding you back.
+                Recognize the struggle. Explore what lies beneath it through faith-based teachings and practical workbooks.
               </p>
               <div className="mt-6 grid grid-cols-2 gap-x-4 gap-y-3 text-lg font-semibold text-slate-400 flex-1">
                 <div className="flex items-start gap-1.5">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>Shame & Guilt</span>
+                  <span><span className="block text-white">“I Can't Forgive Myself”</span><span className="block text-sm text-[#DB910F]">Stuck in Shame & Guilt</span></span>
                 </div>
                 <div className="flex items-start gap-1.5">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>Breaking Fear</span>
+                  <span><span className="block text-white">“What If It Happens Again?”</span><span className="block text-sm text-[#DB910F]">Breaking the Cycle of Fear</span></span>
                 </div>
                 <div className="flex items-start gap-1.5">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>Hidden Patterns</span>
+                  <span><span className="block text-white">“Why Does This Keep Happening to Me?”</span><span className="block text-sm text-[#DB910F]">The Hidden Pattern Holding You Back</span></span>
                 </div>
                 <div className="flex items-start gap-1.5">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>Can't Move On</span>
+                  <span><span className="block text-white">“Why Can't I Let Go?”</span><span className="block text-sm text-[#DB910F]">Why You Can't Move On</span></span>
                 </div>
                 <div className="flex items-start gap-1.5">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>Hopelessness</span>
+                  <span><span className="block text-white">“I Can't See a Way Forward”</span><span className="block text-sm text-[#DB910F]">Fighting Hopelessness</span></span>
                 </div>
                 <div className="flex items-start gap-1.5">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>Lost Purpose</span>
+                  <span><span className="block text-white">“What Is My Purpose Now?”</span><span className="block text-sm text-[#DB910F]">Feeling Lost in Your Purpose</span></span>
                 </div>
                 <div className="flex items-start gap-1.5">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>Exhausted but Broken</span>
+                  <span><span className="block text-white">“I'm Tired of Being Strong”</span><span className="block text-sm text-[#DB910F]">Exhausted but Still Broken</span></span>
                 </div>
                 <div className="flex items-start gap-1.5">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>Resentment</span>
+                  <span><span className="block text-white">“I Can't Get Past What They Did to Me”</span><span className="block text-sm text-[#DB910F]">Resentment Ruining Your Peace</span></span>
                 </div>
                 <div className="flex items-start gap-1.5">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>Anger Turned Inward</span>
+                  <span><span className="block text-white">“I'm Angry With Myself”</span><span className="block text-sm text-[#DB910F]">When Anger Turns Inward</span></span>
                 </div>
                 <div className="flex items-start gap-1.5">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>Overwhelmed by Trauma</span>
+                  <span><span className="block text-white">“Everything Feels Like Too Much”</span><span className="block text-sm text-[#DB910F]">Overwhelmed by Trauma</span></span>
                 </div>
                 <div className="flex items-start gap-1.5">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>Stuck in Your Past</span>
+                  <span><span className="block text-white">“My Past Still Controls My Present”</span><span className="block text-sm text-[#DB910F]">Stuck in Your Past</span></span>
                 </div>
                 <div className="flex items-start gap-1.5">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>Setting Boundaries</span>
+                  <span><span className="block text-white">“Why Do I Feel Guilty Saying No?”</span><span className="block text-sm text-[#DB910F]">Struggling to Set Boundaries</span></span>
                 </div>
                 <div className="flex items-start gap-1.5">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>Financial Despair</span>
+                  <span><span className="block text-white">“How Do I Start All Over Again?”</span><span className="block text-sm text-[#DB910F]">Financial Despair</span></span>
                 </div>
                 <div className="flex items-start gap-1.5">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>Forgiveness</span>
+                  <span><span className="block text-white">“How Can I Forgive After What Happened?”</span><span className="block text-sm text-[#DB910F]">When Forgiveness Feels Impossible</span></span>
                 </div>
                 <div className="flex items-start gap-1.5">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>Lost Identity</span>
+                  <span><span className="block text-white">“I Don't Know Who I Am Anymore”</span><span className="block text-sm text-[#DB910F]">Losing Your Identity & Self-Worth</span></span>
                 </div>
                 <div className="flex items-start gap-1.5">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>Weight of Grief</span>
+                  <span><span className="block text-white">“How Do I Live Without Them?”</span><span className="block text-sm text-[#DB910F]">Carrying the Weight of Grief</span></span>
                 </div>
                 <div className="flex items-start gap-1.5">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>Trapped in Depression</span>
+                  <span><span className="block text-white">“Even the Simplest Things Feel Difficult”</span><span className="block text-sm text-[#DB910F]">Trapped in Depression</span></span>
                 </div>
                 <div className="flex items-start gap-1.5">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>Anxiety Won't Let Go</span>
+                  <span><span className="block text-white">“My Mind Never Seems to Rest”</span><span className="block text-sm text-[#DB910F]">Why Anxiety Won't Let Go</span></span>
                 </div>
               </div>
 
@@ -395,7 +395,7 @@ export default function Home() {
                 </Link>
               </div>
               <p className="mt-6 text-center text-lg font-bold text-white leading-relaxed">
-                18 powerful mini-courses targeting specific root causes of trauma, pain, and emotional distress.
+                18 faith-based mini-courses exploring trauma, pain and emotional distress, with practical workbooks.
               </p>
               <div className="mt-6 flex justify-center">
                 <Link
@@ -408,7 +408,7 @@ export default function Home() {
                         backgroundImage: `linear-gradient(90deg, ${BRAND.teal}, ${BRAND.gold}, ${BRAND.teal})`,
                       }}
                     >
-                      Enroll now - Root-Cause Recovery
+                      Explore Root-Cause Recovery
                     </div>
                   </div>
                 </Link>
@@ -499,10 +499,10 @@ export default function Home() {
       <section className="bg-slate-900 border-y border-slate-800 py-20">
         <div className="mx-auto max-w-4xl px-6 text-center">
           <h2 className="text-3xl md:text-4xl font-extrabold text-white">
-            Discover the Root Cause that Prevents Your Healing
+            What Is Your Inner Voice Telling You?
           </h2>
           <p className="mt-4 text-xl text-slate-300">
-            18 powerful mini-courses targeting specific root causes of trauma, pain, and emotional distress.
+            18 faith-based mini-courses exploring trauma, pain and emotional distress, with practical workbooks.
           </p>
           <div className="mt-10 flex justify-center">
             <Link
@@ -511,7 +511,7 @@ export default function Home() {
             >
               <div className="overflow-hidden rounded-xl border-2 border-slate-700 bg-slate-900/60 backdrop-blur-sm shadow-lg hover:shadow-2xl hover:border-slate-600 transition-all">
                 <div className="h-20 md:h-24 px-12 md:px-16 flex items-center justify-center text-xl md:text-2xl font-bold text-white">
-                  Enroll now - Root-Cause Recovery
+                  Explore Root-Cause Recovery
                 </div>
               </div>
             </Link>
