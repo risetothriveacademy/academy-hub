@@ -10,7 +10,8 @@ const MINI_COURSES = [
     stripe_product_id: "prod_TSOXfjMDZolCjf",
     stripe_name: "Introductory – Recovery: Shame & Guilt",
     title: "Stuck in Shame & Guilt",
-    description: `Shame doesn't just remember what happened; it quietly rewrites who you believe you are. Many clinical approaches teach coping skills, but never touch the lie at the root. In this course, we help you expose the spiritual and emotional roots of shame and guilt, and invite God to heal what no generic method can reach. Our coaching team has walked through deep shame themselves, and knows how hard it is to believe you're lovable again.`
+    hook: "I Can't Forgive Myself",
+    description: `“It's all my fault. I should have known better.” Shame and guilt can shape the way we see ourselves long after an experience has ended. Explore the emotional and spiritual dimensions of self-condemnation, recognize destructive internal narratives and reflect on God's truth about your identity in Christ. The guided workbook supports personal reflection and practical steps toward self-compassion and responsibility without condemnation.`
   },
   {
     order: 2,
@@ -18,7 +19,8 @@ const MINI_COURSES = [
     stripe_product_id: "prod_TSOLXn2nBDbZQP",
     stripe_name: "Introductory – Recovery: Fear",
     title: "Breaking the Cycle of Fear",
-    description: `Fear isn't just "anxiety" to manage; it's often the echo of trauma, loss, and spiritual warfare against your calling. Traditional therapy may teach you to calm your body, but still leave the fear story untouched. Here, we go after the root beliefs and spiritual agreements that keep you bracing for the worst. You'll be guided by people who know what it is to live terrified—and what it is to be set free.`
+    hook: "What If It Happens Again?",
+    description: `“What if I fail again?” Past adversity can leave us anticipating danger even when circumstances change. Explore how fear, learned responses and spiritual beliefs may influence decisions and recognize the Inner Voice™ of discouragement. Through biblical reflection and guided workbook exercises, consider ways to respond to fear without letting it govern every decision.`
   },
   {
     order: 3,
@@ -26,7 +28,8 @@ const MINI_COURSES = [
     stripe_product_id: "prod_TSMpZT57p9oDAq",
     stripe_name: "Introductory – Recovery: Subconscious Drivers & Patterns",
     title: "The Hidden Pattern Holding You Back",
-    description: `If you keep ending up in the same emotional place, there's usually a hidden pattern running in the background. Clinical tools can name the behavior, but rarely show you the spiritual and heart-level script underneath. This course helps you uncover that script—where it started, why it formed, and how to break it with God's truth. Our team has lived these cycles and now walks you step-by-step through real, root-cause change.`
+    hook: "Why Does This Keep Happening to Me?",
+    description: `“Here we go again.” Recurring reactions and decisions can reveal patterns we have not yet recognized. Explore the experiences and beliefs that may contribute to these cycles, examine them in light of biblical truth and use the workbook to identify practical alternatives.`
   },
   {
     order: 4,
@@ -34,7 +37,8 @@ const MINI_COURSES = [
     stripe_product_id: "prod_TSMmWH9yzOYL73",
     stripe_name: "Introductory – Recovery: Past Emotional Attachments",
     title: "Why You Can't Move On",
-    description: `"Just move on" is cruel advice when your nervous system is still holding unhealed pain. Many recoveries stall because the focus stays on surface behavior instead of the wound beneath it. In this course, we help you understand why your heart can't simply "get over it" and how God heals the root so you can truly move forward. You are not stuck because you're weak—you're stuck because something real still needs to be healed.`
+    hook: "Why Can't I Let Go?",
+    description: `“Part of me is still holding on.” Past relationships and seasons can continue to influence our emotions and choices. Explore emotional attachments, unresolved pain and the difficulty of moving forward. Guided reflection and biblical teaching encourage you to consider what releasing the past might mean at your own pace.`
   },
   {
     order: 5,
@@ -42,7 +46,8 @@ const MINI_COURSES = [
     stripe_product_id: "prod_TSMFWg6XFMg9eE",
     stripe_name: "Introductory – Recovery: Hopelessness & Despair",
     title: "Fighting Hopelessness",
-    description: `Hopelessness is what settles in when you've tried to heal and nothing seemed to work. Clinical methods may stabilize you, but they can't always restore hope where your spirit has been crushed. This course goes to the root of your hopelessness—disappointments, spiritual battles, and silent questions you've carried before God. You'll be led by people who know what it is to feel done with life, and to find real hope again.`
+    hook: "I Can't See a Way Forward",
+    description: `“Nothing seems to change.” Repeated disappointments and adversity can make hope difficult to imagine. Explore the emotional and spiritual dimensions of hopelessness, recognize discouraging thoughts and reflect on biblical messages of hope. The workbook encourages manageable next steps and seeking support when needed.`
   },
   {
     order: 6,
@@ -50,7 +55,8 @@ const MINI_COURSES = [
     stripe_product_id: "prod_TSMCerVH0BXsZ3",
     stripe_name: "Introductory – Recovery: Purpose & Calling",
     title: "Feeling Lost in Your Purpose",
-    description: `Trauma doesn't just hurt your emotions; it scrambles your sense of purpose and calling. Many approaches talk about "finding your purpose" without understanding how shattered identity and spiritual warfare block clarity. In this course, we dig into the root wounds that disconnected you from who God made you to be. Our team has walked through seasons of total confusion and will help you rebuild your sense of purpose from the inside out.`
+    hook: "What Is My Purpose Now?",
+    description: `“What am I supposed to do now?” Loss and adversity can disrupt our sense of direction and calling. Explore how identity, past experiences and discouraging beliefs may influence your understanding of purpose. Biblical reflection and workbook exercises help you consider meaningful next steps in God's story.`
   },
   {
     order: 7,
@@ -58,7 +64,8 @@ const MINI_COURSES = [
     stripe_product_id: "prod_TSM6FuEC0lytHa",
     stripe_name: "Introductory – Recovery: Emotional Burnout",
     title: "Exhausted but Still Broken",
-    description: `When you've done the counseling, read the books, and still feel broken, exhaustion sets in. Clinical recovery can keep you functioning, but not always healed—and that constant striving wears your soul out. This course addresses the root causes draining your emotional and spiritual strength, not just your schedule. You'll walk with coaches who know what it is to serve, perform, and still feel shattered—and how God meets you there.`
+    hook: "I'm Tired of Being Strong",
+    description: `“I have nothing left to give.” Sustained pressure and recurring emotional struggles can leave us depleted. Explore factors that may drain emotional and spiritual strength, recognize expectations that keep you striving and reflect on rest, limits and support through faith-based teachings and guided workbook exercises.`
   },
   {
     order: 8,
@@ -66,7 +73,8 @@ const MINI_COURSES = [
     stripe_product_id: "prod_TSLzM8bFDDKr65",
     stripe_name: "Introductory – Recovery: Fear of Rejection & People-Pleasing",
     title: "Resentment Ruining Your Peace",
-    description: `Resentment is often a sign of a wound that was never fully acknowledged or validated. You can talk about forgiveness in therapy, but if the root injustice and pain aren't brought into God's light, bitterness lingers. This course helps you safely explore where resentment started, why it stayed, and how to release it without denying the harm that was done. Our team understands betrayal and disappointment firsthand, and will guide you toward real peace, not forced pretending.`
+    hook: "I Can't Get Past What They Did to Me",
+    description: `“How could they do this to me?” Resentment can reflect pain or injustice that has not been fully acknowledged. Explore how these experiences may continue to affect your peace and relationships. Biblical reflection and workbook exercises invite you to consider releasing resentment without denying harm or abandoning healthy boundaries.`
   },
   {
     order: 9,
@@ -74,7 +82,8 @@ const MINI_COURSES = [
     stripe_product_id: "prod_TSLtNDxCh1xPrx",
     stripe_name: "Introductory – Recovery: Anger & Resentment",
     title: "When Anger Turns Inward",
-    description: `When anger can't be expressed safely, it often turns inward as self-hatred, self-harmful choices, or depression. Clinical tools may label it as a mood issue, but rarely address why your heart decided to attack itself. In this course, we go to the root of that inward anger—what you were never allowed to say, feel, or grieve. You'll be mentored by people who have lived with internal rage and learned how God transforms it into healing and healthy boundaries.`
+    hook: "I'm Angry With Myself",
+    description: `“I should have done something differently.” Anger can sometimes turn into harsh self-criticism. Explore experiences and emotions that may contribute to inward anger, including things left unsaid or ungrieved. Guided reflection and biblical teaching encourage healthier ways to acknowledge anger and establish boundaries.`
   },
   {
     order: 10,
@@ -82,7 +91,8 @@ const MINI_COURSES = [
     stripe_product_id: "prod_TSLqD4IgqeE9qm",
     stripe_name: "Introductory – Recovery: Trauma Healing",
     title: "Overwhelmed by Trauma",
-    description: `Learn how trauma silently rewires your thoughts, emotions, and body—and how to begin reclaiming peace, clarity, and hope through a faith-based recovery approach.`
+    hook: "Everything Feels Like Too Much",
+    description: `“I don't know where to begin.” Trauma can affect thoughts, emotions and physical responses. Explore these connections through a faith-based educational perspective, recognize the Unseen Battle™ and use guided workbook reflection to consider manageable steps toward clarity and support.`
   },
   {
     order: 11,
@@ -90,7 +100,8 @@ const MINI_COURSES = [
     stripe_product_id: "prod_TSLogcuruN2fnZ",
     stripe_name: "Introductory – Recovery: Rejection & Abandonment",
     title: "Stuck in Your Past",
-    description: `Break free from replaying old memories, regrets, and "what ifs" so you can finally move forward without feeling chained to your past.`
+    hook: "My Past Still Controls My Present",
+    description: `“Why do I keep replaying what happened?” Experiences of rejection or abandonment may influence present relationships, beliefs and decisions. Explore recurring memories, regrets and internal narratives through biblical reflection and workbook exercises, considering how to move forward without denying your past.`
   },
   {
     order: 12,
@@ -98,7 +109,8 @@ const MINI_COURSES = [
     stripe_product_id: "prod_TSLjC8OEvYczgR",
     stripe_name: "Introductory – Recovery: Healthy Boundaries",
     title: "Struggling to Set Boundaries",
-    description: `Discover how to say "no" without guilt, honor your God-given limits, and protect your emotional and spiritual health—without feeling selfish.`
+    hook: "Why Do I Feel Guilty Saying No?",
+    description: `“What will they think of me?” Fear of disappointing others can make healthy boundaries difficult. Explore beliefs and experiences that may contribute to this struggle, reflect on God-given limits and practice considering respectful ways to say no through the guided workbook.`
   },
   {
     order: 13,
@@ -106,7 +118,8 @@ const MINI_COURSES = [
     stripe_product_id: "prod_TSLfseLSAWx7wC",
     stripe_name: "Introductory – Recovery: Financial Recovery",
     title: "Financial Despair",
-    description: `Money fears are often rooted in much more than numbers—they carry memories of loss, shame, survival, and feeling unprotected. Budgeting tools can help, but they won't heal the panic and scarcity mindset born in trauma. In this course, we address the emotional and spiritual roots of financial anxiety and how they affect your decisions, relationships, and calling. Our coaches have walked through severe financial distress and know how God heals both the heart and the practical patterns.`
+    hook: "How Do I Start All Over Again?",
+    description: `“What if I lose everything again?” Financial setbacks can affect confidence, identity, relationships and decision-making. Explore the emotional and spiritual dimensions of financial distress, including scarcity beliefs and fear of renewed loss. Biblical reflection and workbook exercises encourage thoughtful steps forward alongside appropriate practical financial support.`
   },
   {
     order: 14,
@@ -114,7 +127,8 @@ const MINI_COURSES = [
     stripe_product_id: "prod_TSLaH2YvBa12HK",
     stripe_name: "Introductory – Recovery: Unforgiveness & Bitterness",
     title: "When Forgiveness Feels Impossible",
-    description: `People-pleasing is self-protection dressed up as kindness. Many methods teach boundaries, but without healing the original rejection or abandonment, the fear never truly leaves. This course helps you identify where rejection first wounded you and how that pain shaped your relationships and identity. You'll be guided by coaches who have lived in that fear and learned how to receive love without constantly performing for it.`
+    hook: "How Can I Forgive After What Happened?",
+    description: `“Forgiving feels impossible.” When harm has occurred, forgiveness can raise difficult emotional and spiritual questions. Explore forgiveness through a biblical perspective and reflect on releasing others into God's hands without denying pain, excusing harm or requiring reconciliation. The workbook supports reflection at your own pace.`
   },
   {
     order: 15,
@@ -122,7 +136,8 @@ const MINI_COURSES = [
     stripe_product_id: "prod_TSLSFJjIbtJ2ZU",
     stripe_name: "Introductory – Recovery: Identity & Self-Worth",
     title: "Losing Your Identity & Self-Worth",
-    description: `Pulling away and going numb can feel safer than risking more hurt. Clinical approaches may label it as depression or shutdown, but often miss the deep story of why your heart closed its doors. This course gently explores the root events and spiritual battles that taught you to disconnect in order to survive. You'll walk with people who know what it is to feel unreachable—and how God slowly brings a numb heart back to life.`
+    hook: "I Don't Know Who I Am Anymore",
+    description: `“I don't recognize myself anymore.” Loss and adversity can shake the roles and beliefs that once defined us. Explore how these experiences may affect identity and self-worth, recognize discouraging internal narratives and reflect on who you are in Christ through guided workbook exercises.`
   },
   {
     order: 16,
@@ -130,7 +145,8 @@ const MINI_COURSES = [
     stripe_product_id: "prod_TSLM7m8TYevDco",
     stripe_name: "Introductory – Recovery: Grief & Loss",
     title: "Carrying the Weight of Grief",
-    description: `When your mind is constantly spinning, it's hard to tell what is trauma, what is fear, and what is God. Coping skills can quiet the noise for a moment, but they don't always address the root confusion created by long-term stress and spiritual warfare. This course helps you understand why your thoughts feel tangled and how to invite God's clarity into the chaos. Our team has lived in mental fog and found practical, faith-centered ways back to clear thinking.`
+    hook: "How Do I Live Without Them?",
+    description: `“Life will never be the same.” Grief can change our daily lives, relationships and sense of meaning. Explore the emotional and spiritual experience of loss, make room for mourning and reflect on God's presence amid pain. The workbook offers space for personal reflection without imposing a timetable for grief.`
   },
   {
     order: 17,
@@ -138,7 +154,8 @@ const MINI_COURSES = [
     stripe_product_id: "prod_TSLEywmKicQnGz",
     stripe_name: "Introductory – Recovery: Depression",
     title: "Trapped in Depression",
-    description: `Betrayal shakes the foundation of how you see people, yourself, and even God. Many clinical approaches can name the trauma, but they can't always walk with you through the spiritual questions and shattered trust that follow. This course goes to the root of that betrayal—what was lost, what was stolen, and what lies tried to attach to your heart. You'll be accompanied by coaches who have survived deep betrayal and know what it means to rebuild trust with wisdom and with God.`
+    hook: "Even the Simplest Things Feel Difficult",
+    description: `“I don't have the energy.” Depression can affect motivation, concentration and everyday functioning. Explore these experiences through faith-based education, reflect on discouraging thoughts and consider small, manageable steps with the guided workbook. This course complements, rather than replaces, professional mental health care.`
   },
   {
     order: 18,
@@ -146,7 +163,8 @@ const MINI_COURSES = [
     stripe_product_id: "prod_TSL8wAz7zBSFaL",
     stripe_name: "Introductory – Recovery: Anxiety",
     title: "Why Anxiety Won't Let Go",
-    description: `Constant anxiety is not just "worrying too much"; it's often your body still reacting to past moments when you were unsafe or blindsided. Medication and coping strategies can quiet symptoms, but they don't always heal the terror beneath. This course helps you trace your anxiety back to its emotional and spiritual roots and invite God into those specific memories and fears. Our coaches know what it's like to live on high alert and will walk with you toward genuine peace.`
+    hook: "My Mind Never Seems to Rest",
+    description: `“What if something goes wrong?” Anxiety can involve persistent worry, physical tension and anticipation of danger. Explore how past experiences and beliefs may contribute to these responses, reflect on biblical messages of peace and use the workbook to consider supportive practical steps alongside appropriate professional care.`
   },
 ];
 
@@ -225,9 +243,11 @@ function CourseCard({
         </span>
       </div>
 
-      <h3 className="text-lg font-bold text-white pr-12 mb-4">
-        {course.title}
-      </h3>
+      <div className="pr-12 mb-4">
+        <p className="text-xs font-semibold tracking-wide text-[#DB910F] mb-2">THE INNER VOICE™</p>
+        <h3 className="text-xl font-bold text-white mb-2">“{course.hook}”</h3>
+        <p className="text-base font-semibold text-[#DB910F]">{course.title}</p>
+      </div>
 
       {isExpanded && (
         <div className="mb-4 rounded-lg bg-slate-800/60 p-4 border border-slate-700 animate-in slide-in-from-top-2">
@@ -259,7 +279,7 @@ function CourseCard({
           className="w-full overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-all transform hover:scale-[1.02] disabled:opacity-50 disabled:cursor-not-allowed"
         >
           <div className="h-12 px-6 flex items-center justify-center text-sm font-bold text-white bg-[#DB910F] hover:bg-[#c4810d]">
-            {isProcessing ? 'Processing...' : 'Enroll Now — $49'}
+            {isProcessing ? 'Processing...' : 'Enroll Now — $49 USD'}
           </div>
         </button>
 
@@ -296,18 +316,18 @@ export default function MinicoursesClient() {
             </div>
 
             <h1 className="text-4xl md:text-5xl font-extrabold text-white mb-6">
-              Discover the Root Cause that Prevents Your Healing
+              What Is Your Inner Voice Telling You?
             </h1>
 
             <p className="text-xl md:text-2xl text-slate-300 leading-relaxed mb-8">
-              Breakthrough teachings with practical workbooks designed to address the root causes holding you back.
+              Recognize the struggle. Explore what lies beneath it. Begin your faith-based recovery journey with guided teachings and practical workbooks.
             </p>
 
             <div className="grid grid-cols-2 md:grid-cols-3 gap-x-6 gap-y-4 text-lg font-semibold text-slate-300 mb-8">
               {MINI_COURSES.map((course) => (
                 <div key={course.slug} className="flex items-start gap-2">
                   <span className="text-[#DB910F] font-bold mt-0.5">•</span>
-                  <span>{course.title}</span>
+                  <div><span className="block text-white">“{course.hook}”</span><span className="block text-sm font-medium text-[#DB910F]">{course.title}</span></div>
                 </div>
               ))}
             </div>
@@ -315,7 +335,7 @@ export default function MinicoursesClient() {
             <div className="flex items-center justify-between border-t border-slate-800 pt-6">
               <span className="text-3xl font-bold text-[#DB910F]">$49 each</span>
               <span className="text-lg text-slate-400">
-                18 powerful mini-courses targeting specific root causes
+                18 faith-based mini-courses with practical workbooks
               </span>
             </div>
           </div>
@@ -328,7 +348,7 @@ export default function MinicoursesClient() {
             Browse All Courses
           </h2>
           <p className="mt-4 text-lg text-slate-400">
-            Click "Learn More" to see how each course addresses the root cause.
+            Click "Learn More" to explore the struggle and what the course teaches.
           </p>
         </div>
 
