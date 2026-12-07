@@ -324,7 +324,7 @@ export default function MinicoursesClient() {
               Recognize the struggle. Explore what lies beneath it. Begin your faith-based recovery journey with guided teachings and practical workbooks.
             </p>
 
-            <div className="grid grid-cols-2 auto-rows-fr gap-3 mb-8">
+            <div className="grid grid-cols-2 md:grid-cols-3 auto-rows-fr gap-3 mb-8">
               {MINI_COURSES.map((course) => (
                 <a key={course.slug} href={`#course-${course.slug}`} className="flex min-h-[76px] items-center justify-center rounded-xl border border-[#0097B2] bg-[#080e18] px-3 py-4 text-center text-base sm:text-xl font-bold text-[#DB910F] hover:bg-slate-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0097B2] transition-colors">
                   “{course.hook}”
